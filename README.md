@@ -110,7 +110,7 @@ memory = 32 GB DDR5-6200 CL30
 | :--- | :--- | :---: |
 | **Monitors** | **2× Xiaomi Gaming G24i 2026** `(dual monitor arm)` | [Gallery](https://www.google.com/search?tbm=isch&q=Xiaomi+Gaming+Monitor+G24i) |
 | **DAC / amp** | **Moondrop Dawn Pro** `(2× CS43131, 4.4 mm output)` | [Amazon](https://www.amazon.com/s?k=Moondrop+Dawn+Pro) |
-| **Headphones** | **Philips SHP9500** `(4.4 mm cable, parametric EQ profile)` | [Amazon](https://www.amazon.com/s?k=Philips+SHP9500) |
+| **Headphones** | **FiiO FT1 Pro** `(4.4 mm cable, parametric EQ profile)` | [Amazon](https://www.amazon.com/dp/B0DM61CHW6?lv=shuf&channelId=500&plpRedirect=mhFallback) |
 | **Microphone** | **FIFINE AM8** `(software EQ and noise processing)` | [Amazon](https://www.amazon.com/s?k=FIFINE+AM8) |
 | **Keyboard** | **AJAZZ AK820 MAX Ultra HE** `(magnetic switches, Rapid Trigger enabled)` | [Amazon](https://www.amazon.com/s?k=AJAZZ+AK820+MAX) |
 | **Mouse** | **Ninjutso Sora V2** `(wireless, 800 DPI)` | [Gallery](https://www.google.com/search?tbm=isch&q=Ninjutso+Sora+V2) |
@@ -135,7 +135,7 @@ desktop_audio:
   windows_output: "WASAPI exclusive mode"
   dac: "Moondrop Dawn Pro (2× CS43131, up to 32-bit/384 kHz)"
   connection: "4.4 mm balanced output"
-  headphones: "Philips SHP9500"
+  headphones: "FiiO FT1 Pro"
   processing: "Parametric EQ profile"
 ```
 
